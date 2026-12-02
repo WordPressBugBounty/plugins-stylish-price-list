@@ -346,6 +346,9 @@ div.masonary-section ul {
 .price_wrapper .name-price-desc .desc.a-tag {
 	font-size: initial
 }
+.price_wrapper .name-price-desc .spl_cstm_style_2_book .desc.a-tag {
+	clear: both;
+}
 .price_wrapper h3.head-title {
 	margin: 25px 0
 }
